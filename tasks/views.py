@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 from rest_framework import viewsets
 from rest_framework.response import Response
 from rest_framework.decorators import action
@@ -21,3 +22,8 @@ class TaskViewSet(viewsets.ModelViewSet):
         task.save()
         return Response({'status': 'tarefa concluida', 'id': task.id})
     
+=======
+from django.shortcuts import render
+
+# Create your views here.
+>>>>>>> 227726422db64827bcd7b6bceaf2aa956f25326a
